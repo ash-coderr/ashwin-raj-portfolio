@@ -1,6 +1,5 @@
 
 | [Home Page]({{ site.baseurl }}/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
-
 # Portfolio
 
 This is my public portfolio for Telling Stories with Data at CMU! I will be updating it as I learn new things in due course.
