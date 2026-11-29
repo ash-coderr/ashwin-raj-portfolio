@@ -57,7 +57,7 @@ In this course I hope to learn:
 [critique by design](critique-by-design)
 
 ## Final project
-Coming Soon!
+The final project was completed in three parts , the forst part was ideation and sketches, the second had a story told with some data visualizations and received feedback from peers and the third and final part was the finished product after being critiqued by fellow classmates and working on those. 
 [Part I](final-project-part-one)
 [Part II](final-project-part-two)
 [Part III](final-project-part-three)
