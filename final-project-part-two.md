@@ -182,7 +182,7 @@ Participants are recruited through classmates and personal networks. No names or
 | Suggestion to include Canada with a car symbol (first two interviews) | Add Canada back as a comparison row with car icons (about 3.9 entries a year for Canadian H-1B workers, DHS FY2022). | The car makes the contrast instant: home is a drive away for Canadians but a long flight, and often a visa appointment, for workers from India. |
 | The flight and visa waiting charts waste space as separate frames (P3) | Combine trips and appointment waits into one visual in a single frame. | Tells the "why only one visit a year" point in one glance and shortens the section. |
 | Blank areas on the time-together timeline are confusing (P3) | Label sleep and work for both me and my parents, and connect the overlapping free time with dotted orange lines. | Every part of the day is explained, and the shared hours stand out. |
-| Unclear why the cooking card shows a woman (P3) | Replace the stock photo with my own photo of cooking while on a call, or add a caption explaining the image. | The image should show the action the card asks readers to take! |
+| Unclear why the cooking card shows a woman (P3) | Replace the stock photo with my own photo of cooking while on a call, or add a caption explaining the image. | The image should show the action the card asks readers to take. |
 
 
 ## Sources
