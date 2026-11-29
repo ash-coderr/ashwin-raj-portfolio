@@ -173,6 +173,7 @@ Participants are recruited through classmates and personal networks. No names or
 **Where participants differed:** the first two interviews mainly suggested removing text, while P3 suggested adding labels to the timeline (sleep and work) so no part of the chart is left blank. Together these point to a balance: fewer sentences around the charts, but clear labels inside them.
 
 ## 6. Changes planned for Part III
+
 | Finding | Planned change | Reason |
 |---|---|---|
 | The seek bar is not instantly understandable (all three interviews) | Flip the colors so orange shows the weeks already played and gray the weeks ahead, switch the button to "playing" mode (pause icon), and make it look more like a song in progress, for example with an elapsed and remaining time counter | Matches how real music players look, so readers recognize it immediately |
