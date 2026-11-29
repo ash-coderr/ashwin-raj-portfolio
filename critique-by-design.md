@@ -1,4 +1,4 @@
-| [home page](https://cmustudent.github.io/tswd-portfolio-templates/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
+| [Home Page](./) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
 
 # Critique by Design
 The task was to select an existing data visualization and improve it by following a five-step design process: selecting a visualization, critiquing its strengths and weaknesses, sketching a possible redesign, gathering feedback, and building the final solution. The goal was to apply good data visualization principles to make the information clearer, more engaging, and easier for the audience to understand. This process also helped us understand how feedback and experimentation can improve a design.
