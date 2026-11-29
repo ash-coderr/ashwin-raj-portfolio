@@ -172,16 +172,19 @@ Participants are recruited through classmates and personal networks. No names or
 
 **Where participants differed:** the first two interviews mainly suggested removing text, while P3 suggested adding labels to the timeline (sleep and work) so no part of the chart is left blank. Together these point to a balance: fewer sentences around the charts, but clear labels inside them.
 
+
 ## 6. Changes planned for Part III
 
 | Finding | Planned change | Reason |
 |---|---|---|
-| The seek bar is not instantly understandable (all three interviews) | Flip the colors so orange shows the weeks already played and gray the weeks ahead, switch the button to "playing" mode (pause icon), and make it look more like a song in progress, for example with an elapsed and remaining time counter | Matches how real music players look, so readers recognize it immediately |
-| The text beside the flight chart is unnecessary (first two interviews) | Remove the supporting text and let the icons carry the message, keeping only the title and source | Less text makes the chart faster to read |
-| Suggestion to include Canada with a car symbol (first two interviews) | Add Canada back as a comparison row with car icons (about 3.9 entries a year for Canadian H-1B workers, DHS FY2022) | The car makes the contrast instant: home is a drive away for Canadians but a long flight, and often a visa appointment, for workers from India |
-| The flight and visa waiting charts waste space as separate frames (P3) | Combine trips and appointment waits into one visual in a single frame | Tells the "why only one visit a year" point in one glance and shortens the section |
-| Blank areas on the time-together timeline are confusing (P3) | Label sleep and work for both me and my parents, and connect the overlapping free time with dotted orange lines | Every part of the day is explained, and the shared hours stand out |
-| Unclear why the cooking card shows a woman (P3) | Replace the stock photo with my own photo of cooking while on a call, or add a caption explaining the image | The image should show the action the card asks readers to take! |
+| The seek bar is not instantly understandable (all three interviews) | Flip the colors so orange shows the weeks already played and gray the weeks ahead, switch the button to "playing" mode (pause icon), and make it look more like a song in progress, for example with an elapsed and remaining time counter. | Matches how real music players look, so readers recognize it immediately. |
+| The text beside the flight chart is unnecessary (first two interviews) | Remove the supporting text and let the icons carry the message, keeping only the title and source. | Less text makes the chart faster to read. |
+| Suggestion to include Canada with a car symbol (first two interviews) | Add Canada back as a comparison row with car icons (about 3.9 entries a year for Canadian H-1B workers, DHS FY2022). | The car makes the contrast instant: home is a drive away for Canadians but a long flight, and often a visa appointment, for workers from India. |
+| The flight and visa waiting charts waste space as separate frames (P3) | Combine trips and appointment waits into one visual in a single frame. | Tells the "why only one visit a year" point in one glance and shortens the section. |
+| Blank areas on the time-together timeline are confusing (P3) | Label sleep and work for both me and my parents, and connect the overlapping free time with dotted orange lines. | Every part of the day is explained, and the shared hours stand out. |
+| Unclear why the cooking card shows a woman (P3) | Replace the stock photo with my own photo of cooking while on a call, or add a caption explaining the image. | The image should show the action the card asks readers to take! |
+
+
 ## Sources
 
 Data sources are listed in the References section of the Shorthand story and on the [Part I page](final-project-part-one.md#4-the-data).
