@@ -42,20 +42,31 @@ The thing that stands out most from this process is how much the user research c
 
 ## References
 
-Full references are listed in the References section of the Shorthand story. The main data sources are:
+Full references are listed in the References section of the [Shorthand story](https://carnegiemellon.shorthandstories.com/call-home-ashwin/index.html). The main sources are:
 
-- Karun, S., McDougal, L., & Singh, A. (2025). Sex disparities in health of older adults in India: Assessing the morbidity-mortality paradox through disability-free life expectancy. *Genus, 81*, 11. https://link.springer.com/article/10.1186/s41118-025-00247-2
-- Schachter, J., & Rukh-Kamaa, A. (2024). *Nonimmigrant admissions and estimated nonimmigrant individuals: 2022.* U.S. Department of Homeland Security, Office of Homeland Security Statistics. https://ohss.dhs.gov/topics/immigration/nonimmigrant/nonimmigrant-fact-sheet
-- U.S. Department of State. (2026, October 21). *Global visa wait times.* https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html
+**Data**
+
+- Karun, S., McDougal, L., & Singh, A. (2025). [Sex disparities in health of older adults in India: Assessing the morbidity-mortality paradox through disability-free life expectancy](https://link.springer.com/article/10.1186/s41118-025-00247-2). *Genus, 81*, 11.
+- Schachter, J., & Rukh-Kamaa, A. (2024). [*Nonimmigrant admissions and estimated nonimmigrant individuals: 2022*](https://ohss.dhs.gov/topics/immigration/nonimmigrant/nonimmigrant-fact-sheet). U.S. Department of Homeland Security, Office of Homeland Security Statistics.
+- U.S. Department of State. (2026, October 21). [*Global visa wait times*](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html).
 - Berinato, S. (2023). *Good charts: The HBR guide to making smarter, more persuasive data visualizations* (updated and expanded ed.). Harvard Business Review Press.
 
-**My calculations:**
+**Images**
+
+- Cover photo (airplane window at sunset): Photo on Pexels. 
+- "Playing on Fast Forward" background: Photo on Unsplash
+- "Call while you cook": Photo by Anna Shvets on Pexels.
+- "Schedule a call": Photo by RDNE Stock project on [Pexels](https://www.pexels.com/photo/person-writing-on-a-calendar-7581018/). [Pexels License](https://www.pexels.com/photo-license/).
+- "Bring them here": Photo by Yasemin Gunes on [Pexels](https://www.pexels.com/photo/flight-dawn-landscape-nature-14600241/). [Pexels License](https://www.pexels.com/photo-license/).
+- Charts: created by the author with Claude (Anthropic), using the data sources above.
+
+**My calculations**
 
 - **Weeks with my mom:** home full-time until 18 (18 × 52 = 936 weeks), plus about 5 weeks a year from 18 to 24 (6 × 5 = 30 weeks), for about 966 weeks. Weeks ahead: about 19 years of life expectancy at 60, with one two-week visit a year, for about 38 weeks.
 - **Time together:** assumes everyone sleeps 11 p.m. to 7 a.m. local time, I work 9 a.m. to 5 p.m. on weekdays, and my parents are at home during the day; India is 10.5 hours ahead of U.S. Eastern Time in November.
 - **Appointment months on the calendar chart:** the Oct. 21, 2026 snapshot date plus each predicted wait.
 
-The data files I compiled are in this repository and documented on the [Part I page](final-project-part-one.md#4-the-data). Images in the story are credited in the Shorthand references and were chosen following the [CMU Libraries guide to using images](https://guides.library.cmu.edu/usingimages).
+The data files I compiled are in this repository and documented on the [Part I page](final-project-part-one.md#4-the-data). Images were chosen following the [CMU Libraries guide to using images](https://guides.library.cmu.edu/usingimages).
 
 ## AI acknowledgements
 
