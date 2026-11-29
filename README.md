@@ -1,66 +1,116 @@
-| [Home Page](./) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
 
+| [Home Page](./) | [Data Viz Examples](dataviz-examples) | [Critique by Design](critique-by-design) | [Final Project I](final-project-part-one) | [Final Project II](final-project-part-two) | [Final Project III](final-project-part-three) |
 
 # Portfolio
-This is my public portfolio for Telling Stories with Data at CMU!  I will be updating it as I learn new things in due course. 
 
-# About me
+Welcome to my portfolio for **Telling Stories with Data** at Carnegie Mellon University!
+
+This portfolio showcases my work throughout the course, including data visualization exercises, design critiques, and my final project. It also reflects how my understanding of visual storytelling has developed over time.
+
+---
+
+## About Me
+
 <p align="center">
   <img src="Ashwin_Headshot.jpeg" alt="Portrait of Ashwin Raj" width="300" />
 </p>
 
-Hi! This is Ashwin Raj, I am a first year masters student at Carnegie Mellon University. I am majoring in Information Systems Management under Business Intelligence and Data Analytics track. I worked with PwC (PricewaterhouseCoopers) for a couple of years as an Associate Consultant implementing digital transformation for clients across the Globe. I have experience in front-end development with React and Angular framework.
+Hi! I'm Ashwin Raj, a first-year master's student at Carnegie Mellon University, pursuing a degree in Information Systems Management with a concentration in Business Intelligence and Data Analytics.
 
-# What I hope to learn
-In this course I hope to learn: 
+Before joining CMU, I worked at PwC (PricewaterhouseCoopers) for a couple of years as an Associate Consultant, helping clients around the world implement digital transformation initiatives. I also have experience in front-end development using React and Angular.
 
-- Create charts that are easy to read and convey suifficient information with minimum clutter.
-- Enhance my design sense with regards to data visualization.
-- Concise presentation.
-- I hope to unlearn some of the traditional ways of displaying data.
-- I hope to be a Product Managers who's slide decks are not mundane!
-
-# Heres my cool data viz
-<div class='tableauPlaceholder' id='viz1795919103492' style='position: relative'><noscript><a href='#'><img alt='Debt_Heatmap ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Go&#47;GovernmentDebtsAcrosstheGlobe&#47;Debt_Heatmap&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='GovernmentDebtsAcrosstheGlobe&#47;Debt_Heatmap' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Go&#47;GovernmentDebtsAcrosstheGlobe&#47;Debt_Heatmap&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                
-<script type='text/javascript'>                    
-  var divElement = document.getElementById('viz1795919103492');                   
-  var vizElement = divElement.getElementsByTagName('object')[0];                   
-  vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                  
-  var scriptElement = document.createElement('script');                   
-  scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    
-  vizElement.parentNode.insertBefore(scriptElement, vizElement);              
-</script>
-
-<div class='tableauPlaceholder' id='viz1793913510595' style='position: relative'><noscript><a href='#'><img alt='Sheet 1 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;co&#47;coviddemo_17939134973510&#47;Sheet1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='coviddemo_17939134973510&#47;Sheet1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;co&#47;coviddemo_17939134973510&#47;Sheet1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                
-<script type='text/javascript'> 
-  var divElement = document.getElementById('viz1793913510595');     
-  var vizElement = divElement.getElementsByTagName('object')[0];              
-  vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';      
-  var scriptElement = document.createElement('script');                
-  scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';           
-  vizElement.parentNode.insertBefore(scriptElement, vizElement);             
-</script>
-
-
-
-# Portfolio
-
-
-## Assignment: [Data visualization #1 ])
-
-
-## Assignment : [Crafting for Clarity- week two sketching exercise]
-<img width="520" height="848" alt="image" src="https://github.com/user-attachments/assets/7ce69276-59f6-4304-8dfe-32397e871702" />
-
-
-## Assignment : [Assignment 3&4: Critique by Design ]
-[critique by design](critique-by-design)
-
-## Final project
-The final project was completed in three parts , the forst part was ideation and sketches, the second had a story told with some data visualizations and received feedback from peers and the third and final part was the finished product after being critiqued by fellow classmates and working on those. 
-[Part I](final-project-part-one)
-[Part II](final-project-part-two)
-[Part III](final-project-part-three)
+I'm interested in combining technology, analytics, and design to communicate ideas effectively and solve real-world problems.
 
 ---
-here._
+
+## What I Hope to Learn
+
+Through this course, I hope to:
+
+- Create charts that are easy to read and communicate meaningful information without unnecessary clutter.
+- Improve my design skills, particularly in data visualization.
+- Learn to present information concisely and effectively.
+- Unlearn some traditional approaches to presenting data and explore more creative alternatives.
+- Become a product manager whose presentations are engaging, informative, and anything but mundane!
+
+---
+
+## My Data Visualization Work
+
+Throughout this course, I explored how different visualization techniques can make data more meaningful and easier to understand.
+
+### Data Visualization Critique #1
+
+For my first critique, I explored visualizations from Makeover Monday and other sources using concepts from *Good Charts*. The exercise helped me think more critically about chart design, clarity, and how effectively a visualization communicates its message.
+
+**[View My Data Visualization Critique #1 (Word Document)](Ashwin_Raj%20-%20Critique%20%231%20%28AI%20Critique%20-%20Fall%202026%29_%20Graphs%20from%20Makeover%20Mondays%20_%20Other%20Sources%20%28The%20Good%20Charts%20Matrix%29-1.docx)**
+
+### Data Visualization Examples
+
+I also explored Tableau visualizations that demonstrate how color, chart selection, and layout can help communicate complex data.
+
+[Explore My Tableau Visualization Examples](dataviz-examples)
+
+---
+
+## Course Assignments
+
+### Assignment 1: Data Visualization Critique
+
+For this assignment, I examined existing data visualizations and considered how effectively they communicated information to their intended audiences.
+
+[View Assignment 1 Document](Ashwin_Raj%20-%20Critique%20%231%20%28AI%20Critique%20-%20Fall%202026%29_%20Graphs%20from%20Makeover%20Mondays%20_%20Other%20Sources%20%28The%20Good%20Charts%20Matrix%29-1.docx)
+
+### Assignment 2: Crafting for Clarity
+
+This sketching exercise helped me explore how simplifying a visualization and making intentional design choices can improve the clarity of its message.
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/7ce69276-59f6-4304-8dfe-32397e871702"
+    alt="Crafting for Clarity sketching exercise"
+    width="520"
+  />
+</p>
+
+### Assignments 3 & 4: Critique by Design
+
+In these assignments, I analyzed an existing visualization, identified opportunities for improvement, and redesigned it using feedback and principles from the course.
+
+[View My Critique by Design Project](critique-by-design)
+
+---
+
+## Final Project: Call Home
+
+My final project explores the emotional cost of living far away from family, particularly for international students and professionals. Through data visualization and storytelling, I wanted to highlight how distance, time zones, and travel restrictions can affect the time we get to spend with our loved ones.
+
+The project was completed in three parts:
+
+### Part I: Ideation and Initial Sketches
+
+I developed the initial idea, identified relevant datasets, and created sketches to explore how the story could be communicated visually.
+
+[View Final Project Part I](final-project-part-one)
+
+### Part II: Story Development and Feedback
+
+I created an initial version of the story using data visualizations and gathered feedback from peers to identify areas for improvement.
+
+[View Final Project Part II](final-project-part-two)
+
+### Part III: Final Story and Reflection
+
+I refined the visualizations and narrative based on the feedback I received, bringing everything together into the final version of the project.
+
+[View Final Project Part III](final-project-part-three)
+
+---
+
+## Final Reflection
+
+This course has helped me understand that effective data visualization is not just about presenting numbers. It is about identifying what matters, removing distractions, and communicating a message that people can easily understand.
+
+One of my biggest takeaways is that even a small design decision, such as changing a color, adjusting a label, or choosing a different chart type, can significantly affect how an audience interprets information.
+
+I hope to apply these lessons in my future work, especially when presenting analytical findings and communicating ideas to different audiences.
