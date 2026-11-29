@@ -112,25 +112,4 @@ These visualizations show that there is no single best way to present data. The 
 
 My main takeaway is that a good visualization should do more than display numbers. It should help the audience quickly understand what matters and why.
 
-<script type="text/javascript">
-(function () {
-  var vizContainers = document.querySelectorAll('.tableauPlaceholder');
 
-  vizContainers.forEach(function (container) {
-    var viz = container.querySelector('object');
-    if (!viz) return;
-
-    viz.style.width = '100%';
-
-    if (container.id === 'viz1795919526823') {
-      viz.style.height = '850px';
-    } else {
-      viz.style.height = Math.max(550, container.offsetWidth * 0.75) + 'px';
-    }
-  });
-
-  var scriptElement = document.createElement('script');
-  scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
-  document.body.appendChild(scriptElement);
-})();
-</script>
