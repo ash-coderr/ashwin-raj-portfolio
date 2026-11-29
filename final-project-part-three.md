@@ -70,9 +70,11 @@ I chose the topic and made the final decisions on the story, design and data. I 
 
 ## Final thoughts
 
-# Final thoughts
-> You can summarize any final thoughts / reflections that don't fit well in the previous sections here.  How did it go?  What did you run out of time for, or wish you had a chance to revisit?  What were you most excited about?  Include any final reflections as you think they might help us understand your process.  If you already included such reflections elsewhere, you can delete this section. 
+# Final thought state
+When I started this project, I wasn't confident I could pull it off. No single dataset had everything I needed, so I had to gather data from several sources and combine it myself: life expectancy from India's official life tables, travel data from the Department of Homeland Security, and visa wait times from the U.S. State Department. Professor Goranson's reassurance that this approach was valid gave me the confidence to go ahead with the idea.
 
-Text here!
+In the end, this became a personal story. I think it will resonate most with Indian students who came to the U.S. to study and stayed to work, because that's my own path. I had hoped to make it relevant to all international students, and to include more data on China in particular, but I ran out of time. That's the first thing I would add with more time.
+
+What I hope readers take away is simple: the time we have with our parents is shorter than it feels, and small habits can make a real difference. If even a few readers call home a little more often after reading it, the story has done its job.
 
 
